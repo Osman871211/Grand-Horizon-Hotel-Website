@@ -1,3 +1,19 @@
+<div data-importer="image" align="center">
+  <img data-importer="image" height="150" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExdnZqYWppdHZlYzJseTN1dm81cTI2d2xobXZqYXN6MGV4eHpwdHJpciZlcD12MV9naWZzX3NlYXJjaCZjdD1n/AFdcYElkoNAUE/giphy.gif"  />
+</div>
+
+###
+
+<div data-importer="profile-views" align="center">
+  <img data-importer="profile-views" src="https://visitor-badge.laobi.icu/badge?page_id=Osman871211.Osman871211&"  />
+</div>
+
+###
+
+
+
+
+
 # 🏨 Grand Horizon Hotel Website
 
 A modern and responsive **luxury hotel website** built with **HTML, CSS, and JavaScript**. ✨
