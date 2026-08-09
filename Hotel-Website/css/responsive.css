@@ -1,0 +1,433 @@
+/* ============================================
+   Grand Horizon Hotel — Responsive Styles
+   Breakpoints: Mobile (<768), Tablet (768-992),
+   Laptop (993-1200), Desktop (>1200)
+   ============================================ */
+
+/* ---------- Laptop (max 1200px) ---------- */
+@media (max-width: 1200px) {
+  .container {
+    max-width: 960px;
+  }
+
+  .hero-content h1 {
+    font-size: 3rem;
+  }
+
+  .rooms-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .facilities-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .team-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .footer-grid {
+    grid-template-columns: 1.5fr 1fr 1fr;
+    gap: 30px;
+  }
+
+  .footer-grid .footer-col:last-child {
+    grid-column: 1 / -1;
+  }
+}
+
+/* ---------- Tablet (max 992px) ---------- */
+@media (max-width: 992px) {
+  .container {
+    max-width: 720px;
+  }
+
+  .section {
+    padding: 60px 0;
+  }
+
+  .section-header h2 {
+    font-size: 1.85rem;
+  }
+
+  /* Navigation — show hamburger */
+  .hamburger {
+    display: flex;
+  }
+
+  .nav-menu {
+    position: fixed;
+    top: var(--nav-height);
+    left: 0;
+    width: 100%;
+    flex-direction: column;
+    background: var(--white);
+    padding: 20px;
+    gap: 4px;
+    box-shadow: var(--shadow);
+    transform: translateY(-120%);
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.35s ease;
+    z-index: 999;
+  }
+
+  .nav-menu.open {
+    transform: translateY(0);
+    opacity: 1;
+    visibility: visible;
+  }
+
+  .nav-menu a {
+    width: 100%;
+    padding: 12px 16px;
+    text-align: center;
+  }
+
+  .nav-login {
+    display: none;
+  }
+
+  .nav-menu .mobile-login {
+    display: block !important;
+    background: var(--primary);
+    color: #FFFFFF !important;
+    border-radius: var(--radius-sm);
+    margin-top: 8px;
+    text-align: center;
+  }
+
+  /* Hero */
+  .hero {
+    min-height: 500px;
+    height: 85vh;
+  }
+
+  .hero-content h1 {
+    font-size: 2.5rem;
+  }
+
+  .hero-arrow {
+    width: 40px;
+    height: 40px;
+    font-size: 1rem;
+  }
+
+  /* About */
+  .about-preview {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .about-image img {
+    height: 350px;
+  }
+
+  /* Rooms */
+  .rooms-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+
+  /* Facilities */
+  .facilities-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* Gallery */
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* Testimonials */
+  .testimonials-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  /* Contact */
+  .contact-wrapper {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  /* Mission / Values */
+  .mission-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .values-list {
+    grid-template-columns: 1fr;
+  }
+
+  .team-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* Services */
+  .service-detail {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .service-detail:nth-child(even) {
+    direction: ltr;
+  }
+
+  .service-detail img {
+    height: 280px;
+  }
+
+  /* Footer */
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .footer-grid .footer-col:last-child {
+    grid-column: auto;
+  }
+
+  /* Page Banner */
+  .page-banner {
+    height: 260px;
+  }
+
+  .page-banner-content h1 {
+    font-size: 2.25rem;
+  }
+}
+
+/* ---------- Mobile (max 768px) ---------- */
+@media (max-width: 768px) {
+  .container {
+    padding: 0 16px;
+  }
+
+  .section {
+    padding: 50px 0;
+  }
+
+  .section-header {
+    margin-bottom: 35px;
+  }
+
+  .section-header h2 {
+    font-size: 1.6rem;
+  }
+
+  /* Hide logo text on very small, keep icon */
+  .nav-logo .logo-text {
+    font-size: 1rem;
+  }
+
+  /* Hero */
+  .hero {
+    height: 75vh;
+    min-height: 450px;
+  }
+
+  .hero-content h1 {
+    font-size: 2rem;
+  }
+
+  .hero-content p {
+    font-size: 1rem;
+  }
+
+  .hero-arrow {
+    display: none;
+  }
+
+  /* About */
+  .about-features {
+    grid-template-columns: 1fr;
+  }
+
+  .about-image img {
+    height: 280px;
+  }
+
+  .about-text h2 {
+    font-size: 1.5rem;
+  }
+
+  /* Rooms — single column */
+  .rooms-grid {
+    grid-template-columns: 1fr;
+    max-width: 400px;
+    margin: 0 auto;
+  }
+
+  /* Facilities */
+  .facilities-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+  }
+
+  .facility-card {
+    padding: 24px 14px;
+  }
+
+  .facility-icon {
+    width: 55px;
+    height: 55px;
+    font-size: 1.3rem;
+  }
+
+  /* Gallery */
+  .gallery-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .gallery-item {
+    height: 220px;
+  }
+
+  /* Testimonials */
+  .testimonials-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* FAQ */
+  .faq-question {
+    padding: 14px 18px;
+    font-size: 0.95rem;
+  }
+
+  /* Contact */
+  .contact-form,
+  .contact-info-card {
+    padding: 28px 20px;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  /* Newsletter */
+  .newsletter {
+    padding: 40px 0;
+  }
+
+  .newsletter h2 {
+    font-size: 1.5rem;
+  }
+
+  .newsletter-form {
+    flex-direction: column;
+    padding: 0 16px;
+  }
+
+  .newsletter-form .btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  /* Team */
+  .team-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+  }
+
+  .team-card img {
+    height: 180px;
+  }
+
+  /* Footer */
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    text-align: center;
+  }
+
+  .footer-col h4::after {
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+  .footer-brand .footer-logo {
+    justify-content: center;
+  }
+
+  .social-links {
+    justify-content: center;
+  }
+
+  .footer-contact li {
+    justify-content: center;
+  }
+
+  .project-credits {
+    padding: 20px 10px;
+  }
+
+  /* Login */
+  .login-card {
+    padding: 36px 24px;
+  }
+
+  /* Map */
+  .map-container {
+    height: 280px;
+  }
+
+  /* Scroll top */
+  .scroll-top {
+    bottom: 20px;
+    right: 20px;
+    width: 40px;
+    height: 40px;
+  }
+
+  /* Page Banner */
+  .page-banner {
+    height: 220px;
+  }
+
+  .page-banner-content h1 {
+    font-size: 1.85rem;
+  }
+
+  /* Lightbox */
+  .lightbox-nav {
+    width: 40px;
+    height: 40px;
+    font-size: 1.3rem;
+  }
+
+  .lightbox-prev { left: 10px; }
+  .lightbox-next { right: 10px; }
+}
+
+/* ---------- Small Mobile (max 480px) ---------- */
+@media (max-width: 480px) {
+  .hero-content h1 {
+    font-size: 1.7rem;
+  }
+
+  .btn {
+    padding: 10px 20px;
+    font-size: 0.875rem;
+  }
+
+  .facilities-grid {
+    grid-template-columns: 1fr;
+    max-width: 300px;
+    margin: 0 auto;
+  }
+
+  .team-grid {
+    grid-template-columns: 1fr;
+    max-width: 280px;
+    margin: 0 auto;
+  }
+
+  .room-filters {
+    gap: 6px;
+  }
+
+  .filter-btn {
+    padding: 6px 14px;
+    font-size: 0.8rem;
+  }
+}

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 60" role="img" aria-label="Grand Horizon Hotel">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F4C81"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="8" width="44" height="44" rx="10" fill="url(#g)"/>
+  <path d="M16 38 V22 L26 30 L36 22 V38 H30 V30 L26 33 L22 30 V38 Z" fill="#FFFFFF"/>
+  <text x="58" y="28" font-family="Poppins, Arial, sans-serif" font-size="16" font-weight="700" fill="#0F4C81">Grand Horizon</text>
+  <text x="58" y="46" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="500" letter-spacing="3" fill="#F59E0B">HOTEL</text>
+</svg>

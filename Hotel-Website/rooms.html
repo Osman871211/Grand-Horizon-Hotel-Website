@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore our luxury rooms and suites at Grand Horizon Hotel. Deluxe, Executive, and Presidential options available.">
+  <title>Rooms &amp; Suites | Grand Horizon Hotel</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <div class="page-loader"><div class="loader-spinner"></div></div>
+
+  <header>
+    <nav class="navbar">
+      <div class="nav-container">
+        <a href="index.html" class="nav-logo">
+          <img src="assets/logo.svg" alt="Grand Horizon Hotel Logo">
+          <div class="logo-text">Grand Horizon<span>HOTEL</span></div>
+        </a>
+        <ul class="nav-menu">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="rooms.html" class="active">Rooms</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="login.html" class="mobile-login">Login</a></li>
+        </ul>
+        <div class="nav-actions">
+          <button class="theme-toggle" aria-label="Toggle dark mode"><i class="fas fa-moon"></i></button>
+          <a href="login.html" class="nav-login">Login</a>
+          <button class="hamburger" aria-label="Open menu"><span></span><span></span><span></span></button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <section class="page-banner" style="background-image: url('https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=1600&q=80');">
+    <div class="page-banner-content">
+      <h1>Rooms &amp; Suites</h1>
+      <div class="breadcrumb">
+        <a href="index.html">Home</a>
+        <i class="fas fa-chevron-right"></i>
+        <span>Rooms</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="subtitle">Accommodation</span>
+        <h2>Find Your Perfect Room</h2>
+        <p>Filter by category to explore our full collection of rooms and suites.</p>
+      </div>
+
+      <!-- Filters -->
+      <div class="room-filters">
+        <button class="filter-btn active" data-filter="all">All Rooms</button>
+        <button class="filter-btn" data-filter="standard">Standard</button>
+        <button class="filter-btn" data-filter="deluxe">Deluxe</button>
+        <button class="filter-btn" data-filter="suite">Suite</button>
+        <button class="filter-btn" data-filter="premium">Premium</button>
+      </div>
+
+      <div class="rooms-grid">
+        <!-- Standard Twin -->
+        <article class="room-card" data-category="standard">
+          <div class="room-image">
+            <img src="https://images.unsplash.com/photo-1631049552057-403cdb8f0658?w=600&q=80" alt="Standard Twin Room">
+            <span class="room-type-badge">Standard</span>
+            <span class="room-price">$99 / night</span>
+          </div>
+          <div class="room-body">
+            <h3>Standard Twin Room</h3>
+            <div class="room-meta">
+              <span><i class="fas fa-user-friends"></i> 2 Guests</span>
+              <span><i class="fas fa-vector-square"></i> 25 m²</span>
+            </div>
+            <div class="room-rating">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i> 4.2
+            </div>
+            <p>Two comfortable twin beds, work desk, free WiFi, and a clean modern bathroom.</p>
+            <a href="contact.html" class="btn btn-outline">Book Now</a>
+          </div>
+        </article>
+
+        <!-- Standard Queen -->
+        <article class="room-card" data-category="standard">
+          <div class="room-image">
+            <img src="https://images.unsplash.com/photo-1566665797739-1674de7a421a?w=600&q=80" alt="Standard Queen Room">
+            <span class="room-type-badge">Standard</span>
+            <span class="room-price">$119 / night</span>
+          </div>
+          <div class="room-body">
+            <h3>Standard Queen Room</h3>
+            <div class="room-meta">
+              <span><i class="fas fa-user-friends"></i> 2 Guests</span>
+              <span><i class="fas fa-vector-square"></i> 28 m²</span>
+            </div>
+            <div class="room-rating">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i> 4.4
+            </div>
+            <p>Queen-size bed, garden view, complimentary toiletries, and smart TV.</p>
+            <a href="contact.html" class="btn btn-outline">Book Now</a>
+          </div>
+        </article>
+
+        <!-- Deluxe King -->
+        <article class="room-card" data-category="deluxe">
+          <div class="room-image">
+            <img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=600&q=80" alt="Deluxe King Room">
+            <span class="room-type-badge">Deluxe</span>
+            <span class="room-price">$149 / night</span>
+          </div>
+          <div class="room-body">
+            <h3>Deluxe King Room</h3>
+            <div class="room-meta">
+              <span><i class="fas fa-user-friends"></i> 2 Guests</span>
+              <span><i class="fas fa-vector-square"></i> 35 m²</span>
+            </div>
+            <div class="room-rating">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i> 4.9
+            </div>
+            <p>Spacious king bed, city view, mini-bar, free WiFi, and a modern ensuite bathroom.</p>
+            <a href="contact.html" class="btn btn-outline">Book Now</a>
+          </div>
+        </article>
+
+        <!-- Deluxe Twin -->
+        <article class="room-card" data-category="deluxe">
+          <div class="room-image">
+            <img src="https://images.unsplash.com/photo-1591088398332-8a7791972843?w=600&q=80" alt="Deluxe Twin Room">
+            <span class="room-type-badge">Deluxe</span>
+            <span class="room-price">$159 / night</span>
+          </div>
+          <div class="room-body">
+            <h3>Deluxe Twin Room</h3>
+            <div class="room-meta">
+              <span><i class="fas fa-user-friends"></i> 2 Guests</span>
+              <span><i class="fas fa-vector-square"></i> 38 m²</span>
+            </div>
+            <div class="room-rating">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i> 4.7
+            </div>
+            <p>Two deluxe twin beds, sitting area, balcony access, and premium amenities.</p>
+            <a href="contact.html" class="btn btn-outline">Book Now</a>
+          </div>
+        </article>
+
+        <!-- Executive Suite -->
+        <article class="room-card" data-category="suite">
+          <div class="room-image">
+            <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=600&q=80" alt="Executive Suite">
+            <span class="room-type-badge">Suite</span>
+            <span class="room-price">$249 / night</span>
+          </div>
+          <div class="room-body">
+            <h3>Executive Suite</h3>
+            <div class="room-meta">
+              <span><i class="fas fa-user-friends"></i> 3 Guests</span>
+              <span><i class="fas fa-vector-square"></i> 55 m²</span>
+            </div>
+            <div class="room-rating">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i> 4.8
+            </div>
+            <p>Separate living area, premium amenities, work space, and panoramic horizon views.</p>
+            <a href="contact.html" class="btn btn-outline">Book Now</a>
+          </div>
+        </article>
+
+        <!-- Family Suite -->
+        <article class="room-card" data-category="suite">
+          <div class="room-image">
+            <img src="https://images.unsplash.com/photo-1578683010236-d716f9a3f461?w=600&q=80" alt="Family Suite">
+            <span class="room-type-badge">Suite</span>
+            <span class="room-price">$279 / night</span>
+          </div>
+          <div class="room-body">
+            <h3>Family Suite</h3>
+            <div class="room-meta">
+              <span><i class="fas fa-user-friends"></i> 5 Guests</span>
+              <span><i class="fas fa-vector-square"></i> 70 m²</span>
+            </div>
+            <div class="room-rating">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i> 4.9
+            </div>
+            <p>Two bedrooms, living room, kitchenette — ideal for families traveling together.</p>
+            <a href="contact.html" class="btn btn-outline">Book Now</a>
+          </div>
+        </article>
+
+        <!-- Presidential Suite -->
+        <article class="room-card" data-category="premium">
+          <div class="room-image">
+            <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?w=600&q=80" alt="Presidential Suite">
+            <span class="room-type-badge">Premium</span>
+            <span class="room-price">$399 / night</span>
+          </div>
+          <div class="room-body">
+            <h3>Presidential Suite</h3>
+            <div class="room-meta">
+              <span><i class="fas fa-user-friends"></i> 4 Guests</span>
+              <span><i class="fas fa-vector-square"></i> 90 m²</span>
+            </div>
+            <div class="room-rating">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i> 5.0
+            </div>
+            <p>Ultimate luxury with private lounge, jacuzzi, butler service, and VIP amenities.</p>
+            <a href="contact.html" class="btn btn-outline">Book Now</a>
+          </div>
+        </article>
+
+        <!-- Horizon Penthouse -->
+        <article class="room-card" data-category="premium">
+          <div class="room-image">
+            <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=600&q=80" alt="Horizon Penthouse">
+            <span class="room-type-badge">Premium</span>
+            <span class="room-price">$499 / night</span>
+          </div>
+          <div class="room-body">
+            <h3>Horizon Penthouse</h3>
+            <div class="room-meta">
+              <span><i class="fas fa-user-friends"></i> 6 Guests</span>
+              <span><i class="fas fa-vector-square"></i> 120 m²</span>
+            </div>
+            <div class="room-rating">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i> 5.0
+            </div>
+            <p>Top-floor penthouse with private terrace, dining room, spa bath, and skyline views.</p>
+            <a href="contact.html" class="btn btn-outline">Book Now</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <img src="assets/logo.svg" alt="Grand Horizon Hotel">
+            <span>Grand Horizon Hotel</span>
+          </div>
+          <p>Experience luxury redefined. Grand Horizon Hotel offers world-class hospitality, elegant rooms, and unforgettable memories in the heart of the city.</p>
+          <div class="social-links">
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="rooms.html">Rooms</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="services.html">Restaurant</a></li>
+            <li><a href="services.html">Swimming Pool</a></li>
+            <li><a href="services.html">Spa &amp; Wellness</a></li>
+            <li><a href="services.html">Conference Hall</a></li>
+            <li><a href="services.html">Room Service</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact Information</h4>
+          <ul class="footer-contact">
+            <li><i class="fas fa-envelope"></i> info@grandhorizonhotel.com</li>
+            <li><i class="fas fa-phone-alt"></i> +1 (555) 123-4567</li>
+            <li><i class="fas fa-map-marker-alt"></i> 123 Horizon Avenue, Downtown District, City 10001</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="project-credits">
+          <p class="supervisor-label">Project Supervisor</p>
+          <p class="supervisor-name">MD. FAKHAR UDDIN</p>
+          <p class="supervisor-id">ID: 871232</p>
+          <p class="designed-by">Designed &amp; Developed by Student Project</p>
+        </div>
+        <p class="copyright">&copy; 2026 Hotel Website. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="scroll-top" aria-label="Scroll to top"><i class="fas fa-arrow-up"></i></button>
+  <script src="js/script.js"></script>
+</body>
+</html>
